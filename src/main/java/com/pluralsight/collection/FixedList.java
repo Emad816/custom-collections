@@ -12,7 +12,11 @@ public class FixedList<T> {
     }
 
     public void add(T item) {
-        items.add(item);
+        if (items.size() < maxSize) {
+            items.add(item);
+        }else  {
+            System.out.println("List is full");
+        }
     }
 
     public List<T> getItems() {
